@@ -6,7 +6,7 @@ Most of my embedded work so far has come through the Embedded in Embedded (EiE) 
 
 ### What I'm working on
 
-**PC hardware monitor over BLE** ([embedded_in_embedded_2026](https://github.com/Cealrglario/embedded_in_embedded_2026))
+**PC hardware monitor over BLE** ([embedded_in_embedded_2026](https://github.com/Cealrglario/windows_pc_sidecar))
 
 This is my final project for my second year of EiE, and now my favourite personal project. An nRF52840 acts as a small "sidecar" display for my PC: a Python script on the PC collects CPU/GPU/RAM usage, clocks, temperatures, power draw and network activity, then sends them over Bluetooth Low Energy to the board, which shows them on an LCD.
 
